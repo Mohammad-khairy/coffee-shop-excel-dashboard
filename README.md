@@ -19,6 +19,13 @@ Headline numbers for the year:
 
 The workbook is organized as three dashboard pages - **Store Performance**, **Revenue Analysis** and **Customer &amp; Product Analysis** - navigated with on-sheet arrow buttons, with a filter panel for month and age group.
 
+## At a glance
+
+<div align="center">
+  <img src="insights.svg" alt="Headline metrics and chart" width="100%"/>
+</div>
+
+
 ## Page 1 - Store Performance
 
 ![Store Performance page](page-store-performance.jpg)
