@@ -2,8 +2,10 @@
 
 ![Coffee Shop Sales](header.svg)
 
-![Excel](https://img.shields.io/badge/Excel-dashboard-217346?logo=microsoft-excel&logoColor=white)
-![Pivot Tables](https://img.shields.io/badge/Pivot%20Tables%20%2B%20Slicers-interactive-3d2716)
+![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-dashboard-217346?logo=microsoft-excel&logoColor=white)
+![Power Query](https://img.shields.io/badge/Power%20Query-data%20prep-3d2716)
+![Pivot Table](https://img.shields.io/badge/Pivot%20Table%20%2B%20Slicers-interactive-3d2716)
+![DAX](https://img.shields.io/badge/DAX-measures-c98a4b)
 ![Status](https://img.shields.io/badge/status-complete-c98a4b)
 
 ## The project
@@ -69,7 +71,7 @@ A full KPI strip (Net Sales, Net Profit, Return Rate, Refund Rate) on top, a fil
 
 ## Tools and techniques
 
-- **Excel** - Pivot Tables, Pivot Charts, slicers and a filter panel over a cleaned transactional dataset
+- **Microsoft Excel** - Pivot Table, Pivot Charts, slicers and a filter panel over a transactional dataset cleaned and shaped in **Power Query**, with **DAX** measures
 - Multi-page dashboard design with on-sheet navigation buttons
 - Actual-vs-target variance analysis with a variance % axis
 - Customer segmentation by gender and age band, product ranking by both volume and profit
